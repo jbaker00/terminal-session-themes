@@ -45,6 +45,7 @@ imports it directly.
 | 20 | Forest Deck | `#3E6B3A` | `#F2F8EF` | 15pt |
 | 21 | Slate Deck | `#5A6472` | `#F5F7FA` | 15pt |
 | 22 | Rust Deck | `#8A4A34` | `#FBF3EF` | 15pt |
+| 23 | IBM 3090 | `#000000` | `#33FF33` | 18pt |
 
 **1–5** are the well-known community palettes, ported to Terminal.app.
 
@@ -57,6 +58,13 @@ before use. Rename them to match your own machines.
 
 **17–22** are the deck themes: mid-tone coloured backgrounds instead of near
 black, for a terminal on a wall display or a second monitor read at a distance.
+
+**23** is an IBM 3270 display-station look from the 3090 era: phosphor green on
+black, the full 3279 colour set, a blinking block cursor and an 80×24 window.
+It uses the free `3270` font (`brew install --cask font-3270`); without it
+Terminal falls back to its default monospace font.
+
+![IBM 3090](screenshots/ibm_3090.png)
 
 ## Readability rules
 
