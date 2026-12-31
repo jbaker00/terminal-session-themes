@@ -1,3 +1,9 @@
 .DS_Store
 .prefs-staged.plist
 *.plist.bak
+
+# Only the numbered profiles ("7 Claude Signal.terminal") belong to this repo.
+# Other themes kept in profiles/ are third-party and stay local.
+profiles/*.terminal
+!profiles/[0-9] *.terminal
+!profiles/[0-9][0-9] *.terminal
